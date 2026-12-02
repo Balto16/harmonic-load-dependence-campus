@@ -1,0 +1,17 @@
+codigo,uso,grupo,analizador,conexion,transformador_kVA,secundario,acometida,inicio,fin,intervalos,IL_A,archivo_serie,archivo_espectro
+C1,Agua helada,Climatización,Fluke 1775,"3 hilos, sin neutro",1000.0,480 V delta,MT1,2026-08-17,2026-08-28,1272,471.22,series_10min/C1.csv,espectros_10min/C1.csv
+C2,Agua helada,Climatización,A-Eberle PQ-Box 150,"3 hilos, sin neutro",1000.0,480Y/277 V,MT1,2026-08-28,2026-09-08,1570,415.0,series_10min/C2.csv,
+C3,Agua helada,Climatización,A-Eberle PQ-Box 150,"3 hilos, sin neutro",500.0,480Y/277 V,MT1,2026-08-18,2026-08-28,1471,235.57,series_10min/C3.csv,
+C4,Casa de máquinas,Climatización,A-Eberle PQ-Box 150,"estrella, 4 hilos",1000.0,480Y/277 V,MT2,2026-08-28,2026-09-08,1592,549.51,series_10min/C4.csv,espectros_10min/C4.csv
+C5,Bombas y chiller,Climatización,A-Eberle PQ-Box 150,"3 hilos, sin neutro",750.0,208Y/120 V,MT2,2025-07-10,2025-08-11,4572,275.37,series_10min/C5.csv,
+C6,UMA,Climatización,A-Eberle PQ-Box 150,"estrella, 4 hilos",750.0,208Y/120 V,MT2,2025-07-10,2025-08-11,4572,26.97,series_10min/C6.csv,espectros_10min/C6.csv
+E1,Uso mixto,Edificio,A-Eberle PQ-Box 150,"estrella, 4 hilos",750.0,208Y/120 V,MT1,2026-07-06,2026-07-16,1402,741.48,series_10min/E1.csv,espectros_10min/E1.csv
+E2,Uso mixto,Edificio,A-Eberle PQ-Box 150,"estrella, 4 hilos",750.0,208Y/120 V,MT1,2026-08-17,2026-08-28,1558,433.78,series_10min/E2.csv,espectros_10min/E2.csv
+E3,Aulas,Edificio,Fluke 1775,"estrella, 4 hilos",500.0,208Y/120 V,MT2,2026-07-06,2026-07-16,1417,153.73,series_10min/E3.csv,espectros_10min/E3.csv
+E4,Administrativo y auditorio,Edificio,Fluke 1775,"estrella, 4 hilos",750.0,208Y/120 V,MT1,2026-06-22,2026-06-30,1056,347.57,series_10min/E4.csv,espectros_10min/E4.csv
+E5,Administrativo,Edificio,A-Eberle PQ-Box 300,"estrella, 4 hilos",750.0,208Y/120 V,MT2,2025-07-10,2025-08-11,4571,78.15,series_10min/E5.csv,espectros_10min/E5.csv
+E6,Servicios,Edificio,Fluke 1775,"estrella, 4 hilos",500.0,208Y/120 V,MT2,2026-07-06,2026-07-16,1413,172.69,series_10min/E6.csv,espectros_10min/E6.csv
+E7,Centro de datos y oficinas,Edificio,A-Eberle PQ-Box 150,"estrella, 4 hilos",750.0,208Y/120 V,MT1,2026-06-19,2026-06-30,1582,351.67,series_10min/E7.csv,espectros_10min/E7.csv
+E8,Investigación,Edificio,Fluke 1775,"estrella, 4 hilos",500.0,208Y/120 V,MT2,2026-03-23,2026-03-31,1126,253.61,series_10min/E8.csv,espectros_10min/E8.csv
+E9,Laboratorio,Edificio,A-Eberle PQ-Box 300,"estrella, 4 hilos",300.0,208Y/120 V,MT2,2026-03-23,2026-03-31,1176,22.19,series_10min/E9.csv,espectros_10min/E9.csv
+E10,Cafetería,Edificio,Fluke 1775,"estrella, 4 hilos",,,MT2,2026-09-07,2026-09-08,146,178.4,series_10min/E10.csv,espectros_10min/E10.csv

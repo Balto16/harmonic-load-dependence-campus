@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "Si usa estos datos o el código, cite el artículo asociado."
+title: "Distorsión y emisión armónica de corriente frente al nivel de carga en 16 usos finales de un campus universitario"
+type: dataset
+authors:
+  - family-names: Nieto
+    given-names: Irving
+    affiliation: "Facultad de Ingeniería Eléctrica, Universidad Tecnológica de Panamá"
+  - family-names: Cheng
+    given-names: William
+    affiliation: "Facultad de Ingeniería Eléctrica, Universidad Tecnológica de Panamá"
+  - family-names: Testa
+    given-names: Anthony
+    affiliation: "Facultad de Ingeniería Eléctrica, Universidad Tecnológica de Panamá"
+date-released: 2026-12-02
+keywords:
+  - armónicos de corriente
+  - calidad de energía
+  - THD
+  - TDD
+  - mediciones de campo
+  - edificaciones
+  - climatización
+preferred-citation:
+  type: article
+  title: "Dependencia de la distorsión y la emisión armónica de corriente respecto del nivel de carga en distintos usos finales de la energía"
+  authors:
+    - family-names: Nieto
+      given-names: Irving
+    - family-names: Cheng
+      given-names: William
+    - family-names: Testa
+      given-names: Anthony
+  year: 2026
+  publisher:
+    name: "Universidad Tecnológica de Panamá"
